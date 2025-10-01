@@ -29,6 +29,7 @@ public class IndeksMassaTubuh {
         }
 
         // Output
+        System.out.println("\n========== HASIL ===========");
         System.out.println("Nilai IMT : " + imt);
         System.out.println("Kriteria  : " + kategori);
     }

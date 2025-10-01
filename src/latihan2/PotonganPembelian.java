@@ -20,6 +20,7 @@ public class PotonganPembelian {
         double bayar = total - potongan;
 
         // Output
+        System.out.println("\n========== HASIL ===========");
         System.out.println("Besarnya potongan Rp. " + potongan);
         System.out.println("Jumlah yang harus dibayarkan Rp. " + bayar);
     }
